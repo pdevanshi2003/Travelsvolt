@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Analysis Charts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #343a40;
+            margin-bottom: 30px;
+        }
+        .chart-section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+        }
+        h2 {
+            color: #495057;
+            margin-bottom: 15px;
+        }
+        img {
+            max-width: 80%;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        .interpretation-section {
+            background: #e8f4fd;
+            border-left: 4px solid #007bff;
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 800px;
+            text-align: left;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .interpretation-section h3 {
+            color: #007bff;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .interpretation-section p {
+            color: #495057;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        .error-message {
+            color: #dc3545;
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <h1>Data Analysis Charts</h1>
+    
+    <!-- Assignment 1 -->
+    <h2 style="color:#2c3e50;">Assignment 1 Charts</h2>
+    <div class="chart-section">
+        <h3>Chart 1 – Python Code Chart (Voltage vs Timestamp)</h3>
+        <img src="{{ url_for('static', filename='Unknown.png') }}" alt="Chart 1" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: Unknown.png</div>'">
+    </div>
+    
+    <div class="chart-section">
+        <h3>Chart 2 – Python Code Chart (Voltage with Moving Average)</h3>
+        <img src="{{ url_for('static', filename='Unknown-2.png') }}" alt="Chart 2" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: Unknown-2.png</div>'">
+    </div>
+    
+    <div class="chart-section">
+        <h3>Chart 3 – Excel Chart</h3>
+        <img src="{{ url_for('static', filename='WhatsApp Image 2025-08-16 at 22.36.23.jpeg') }}" alt="Chart 3" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: WhatsApp Image 2025-08-16 at 22.36.23.jpeg</div>'">
+    </div>
+    
+    <!-- Data Interpretation Section -->
+    <div class="interpretation-section">
+        <h3>🔍 DATA INTERPRETATION</h3>
+        <p>1. The voltage data shows a clear declining trend over time, indicating a discharge pattern typical of battery systems.</p>
+        <p>2. There are cyclical fluctuations superimposed on the main declining trend, suggesting periodic load variations or charging cycles.</p>
+        <p>3. The overall voltage range spans from approximately 32V down to 18V, representing a significant discharge cycle.</p>
+        <p>4. The polynomial trendline captures the non-linear nature of the discharge, showing accelerated voltage drop in later periods.</p>
+        <p>5. The presence of noise in the signal suggests real-world measurement conditions with some environmental or instrumental variations.</p>
+    </div>
+    
+    <!-- Assignment 2 -->
+    <h2 style="color:#2c3e50;">Assignment 2 Charts</h2>
+    <div class="chart-section">
+        <h3>Chart 4 – Histogram of Cleaned Values</h3>
+        <img src="{{ url_for('static', filename='WhatsApp Image 2025-08-16 at 22.38.07.jpeg') }}" alt="Chart 4" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: WhatsApp Image 2025-08-16 at 22.38.07.jpeg</div>'">
+    </div>
+    
+    <div class="chart-section">
+        <h3>Chart 5 – Bar Chart for 12th Day (Red = Below Avg)</h3>
+        <img src="{{ url_for('static', filename='WhatsApp Image 2025-08-16 at 22.38.19.jpeg') }}" alt="Chart 5" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: WhatsApp Image 2025-08-16 at 22.38.19.jpeg</div>'">
+    </div>
+    
+    <!-- Assignment 3 -->
+    <h2 style="color:#2c3e50;">Assignment 3 Charts</h2>
+    <div class="chart-section">
+        <h3>Chart 6 – Assignment 3 Graph 1</h3>
+        <img src="{{ url_for('static', filename='ch4.jpeg') }}" alt="Assignment 3 Graph 1" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: ch4.jpeg</div>'">
+    </div>
+    
+    <div class="chart-section">
+        <h3>Chart 7 – Assignment 3 Graph 2</h3>
+        <img src="{{ url_for('static', filename='ch5.jpeg') }}" alt="Assignment 3 Graph 2" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: ch5.jpeg</div>'">
+    </div>
+    
+    <div class="chart-section">
+        <h3>Chart 8 – Assignment 3 Graph 3</h3>
+        <img src="{{ url_for('static', filename='ch6.jpeg') }}" alt="Assignment 3 Graph 3" onerror="this.parentNode.innerHTML='<div class=\'error-message\'>Image not found: ch6.jpeg</div>'">
+    </div>
+</body>
+</html>
